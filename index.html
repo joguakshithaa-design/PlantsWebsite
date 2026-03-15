@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verdantia | The Green Haven</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(to right, #1e3c2f, #2e8b57);
+}
+
+.container{
+    text-align:center;
+    background: rgba(255,255,255,0.1);
+    padding:50px 40px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    width:400px;
+    color:white;
+}
+
+h1{
+    font-size:45px;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:20px;
+    font-style:italic;
+    margin-bottom:20px;
+    color:#d4ffea;
+}
+
+.container p{
+    font-size:16px;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    color:white;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: scale(1.1);
+    background: linear-gradient(to right, #185a9d, #43cea2);
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Verdantia</h1>
+    <p class="tagline">The Green Heaven</p>
+    <p>Welcome to a world where nature breathes, leaves whisper,
+       and every plant tells a story of life and freshness.</p>
+
+    <button onclick="enterSite()">Explore Nature →</button>
+</div>
+
+<script>
+function enterSite(){
+    window.location.href="pro.html";
+}
+</script>
+
+</body>
+</html>

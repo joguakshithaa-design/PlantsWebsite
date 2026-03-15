@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #56ab2f, #a8e063);
+    color:#1b4332;
+}
+
+/* Hero Section */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#ffffff;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero h2{
+    font-size:28px;
+    margin-top:20px;
+    color:#0b3d2e;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:40px;
+    color:#204e3a;
+}
+
+/* Buttons Section */
+button{
+    width:230px;
+    padding:12px;
+    margin:10px;
+    font-size:17px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    color:white;
+    transition:0.3s ease;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:scale(1.08);
+    background: linear-gradient(to right, #38ef7d, #11998e);
+    box-shadow:0 6px 18px rgba(0,0,0,0.3);
+}
+
+/* Marquee Styling */
+marquee{
+    font-weight:bold;
+    letter-spacing:2px;
+}
+</style>
+<body>
+
+<div class="hero">
+  <h1> <marquee>Green Paradise</marquee></h1>
+
+<section id="home" class="hero">
+    <h2>Plants Make Life Possible </h2>
+    <p>Explore different types of plants and their benefits.</p>
+</section>
+    <h1>Some Types of Plants</h1>
+   <h2><button onclick="enterIn()">Indoor plants</button></h2>
+   <h2><button onclick="enterOut()">Outdoor plants</button></h2>
+   <h2><button onclick="enterFlower()">Flowering plants</button></h2>
+   <h2><button onclick="enterBiennial()">Biennial plants</button></h2>
+   <h2><button onclick="enterDesert()">Desert plants</button></h2>
+</div>
+<script>
+function enterIn(){
+    window.location.href="indoor.html";
+}
+</script>
+<script>
+function enterOut(){
+    window.location.href="out.html";
+}
+</script>
+<script>
+function enterFlower(){
+    window.location.href="flower.html";
+}
+</script>
+<script>
+function enterBiennial(){
+    window.location.href="biennial.html";
+}
+</script>
+<script>
+function enterDesert(){
+    window.location.href="desert.html";
+}
+</script>
+</body>
+</html>

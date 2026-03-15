@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+}
+
+/* Section Styling */
+.plants{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.plants h1{
+    font-size:40px;
+    margin-bottom:40px;
+    color:#1b4332;
+    text-shadow:2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Card Container */
+.card{
+    display:inline-block;
+    width:280px;
+    margin:20px;
+    padding:20px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+    vertical-align:top;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Image Styling */
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* Title */
+.card h3{
+    margin:15px 0 10px;
+    color:#2d6a4f;
+    font-size:22px;
+}
+
+/* Paragraph */
+.card p{
+    font-size:15px;
+    color:#555;
+    line-height:1.5;
+}
+</style>
+</head>
+<body>
+    <section id="plants" class="plants">
+     <h1>Biennial Plants</h1>
+    <div class="card">
+        <img src="https://www.zojirushi.com/blog/wp-content/uploads/2016/01/riceplant01.jpg">
+        <h3>Rice</h3>
+        <p id="benefits" >Main source of energy (rich in carbohydrates)Easy to digestGives instant energyGluten-free food, Used as staple food in India</p>
+    </div>
+
+    <div class="card">
+        <img src="https://i0.wp.com/www.pioneeragroindustry.com/shop/wp-content/uploads/2017/10/beetroot-1.jpg?fit=600%2C600&ssl=1">
+        <h3>Beetroot</h3>
+        <p id="benefits" >Rich in iron,Helps increase hemoglobin, Good for blood circulation,Improves stamina</p>
+    </div>
+    <div class="card">
+        <img src="https://nurserylive.com/cdn/shop/products/nurserylive-seeds-cabbage-poi-desi-vegetable-seeds-16968673558668.jpg?v=1634203255">
+        <h3>Cabage</h3>
+        <p id="benefits" >Rich in vitamins C and K,Good for digestion,Boosts immunity,Low in calories.</p>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-VMXPX3J76gJ48Ma8oEvgKHuaEH7feOIKHQ&s">
+        <h3>Carrot</h3>
+        <p id="benefits" >Rich in vitamins C and K,Good for digestion,Boosts immunity,Low in calories.</p>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNfCfuRf_eiLQB6NjJX4dqAkkkleMCXliZaQ&s">
+        <h3>Hollyhock</h3>
+        <p id="benefits" >Rich in vitamins C and K,Good for digestion,Boosts immunity,Low in calories.</p>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqLS4qgJx94N4LQqkZlpgEwwjp8S1xmFpQaA&s">
+        <h3>Onion</h3>
+        <p id="benefits" >Rich in vitamins C and K,Good for digestion,Boosts immunity,Low in calories.</p>
+    </div><br>
+    </section>
+</body>
+</html>

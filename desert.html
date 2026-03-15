@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+}
+
+/* Section Styling */
+.plants{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.plants h1{
+    font-size:40px;
+    margin-bottom:40px;
+    color:#1b4332;
+    text-shadow:2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Card Container */
+.card{
+    display:inline-block;
+    width:280px;
+    margin:20px;
+    padding:20px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+    vertical-align:top;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Image Styling */
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* Title */
+.card h3{
+    margin:15px 0 10px;
+    color:#2d6a4f;
+    font-size:22px;
+}
+
+/* Paragraph */
+.card p{
+    font-size:15px;
+    color:#555;
+    line-height:1.5;
+}
+</style>
+</head>
+<body>
+    <section id="plants" class="plants">
+    <h1>Desert Plants</h1>
+    <div class="card">
+        <img src="https://cdn.britannica.com/19/12419-050-79CE9189/Babylonians-sexes-date-palm-plants-Hammurabi-species.jpg">
+        <h3>Date Palm</h3>
+        <p id="benefits" >Produces dates (rich in iron and energy),Good for digestion,Gives instant energy,Provides shade in hot desert regions</p>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3nWhaCX6sLblbNjUgUUgzWX7yLwItQiiJsw&s">
+        <h3>Agave</h3>
+        <p id="benefits" >Used to make natural sweeteners, Fiber is used to make ropes and mats,Requires very little water</p>
+    </div>
+    <div class="card">
+        <img src="https://i.etsystatic.com/8001549/r/il/ea8aac/3251603922/il_fullxfull.3251603922_7lpp.jpg">
+        <h3>Catcus</h3>
+        <p id="benefits" >Stores water and survives in dry areas, Some types (like prickly pear) are edible, Helps in hydration,Used in juices and traditional remedies.</p>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQbesIiSxVtdrRsFugVwtHvbgyT5VanOzkWw&s">
+        <h3>Prickly Pear</h3>
+        <p id="benefits" >Stores water and survives in dry areas, Some types (like prickly pear) are edible, Helps in hydration,Used in juices and traditional remedies.</p>
+    </div>
+    <div class="card">
+        <img src="https://nurserylive.com/cdn/shop/products/nurserylive-plants-aloe-vera-succulent-plant-16968585871500_700x700.jpg?v=1634213151">
+        <h3>Aloe Vera</h3>
+        <p id="benefits" >Used for skin care, healing wounds, and improving digestion.</p>
+    </div><br>
+    </section>
+</body>
+</html>

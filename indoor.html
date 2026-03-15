@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+}
+
+/* Section Styling */
+.plants{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.plants h1{
+    font-size:40px;
+    margin-bottom:40px;
+    color:#1b4332;
+    text-shadow:2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Card Container */
+.card{
+    display:inline-block;
+    width:280px;
+    margin:20px;
+    padding:20px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+    vertical-align:top;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Image Styling */
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* Title */
+.card h3{
+    margin:15px 0 10px;
+    color:#2d6a4f;
+    font-size:22px;
+}
+
+/* Paragraph */
+.card p{
+    font-size:15px;
+    color:#555;
+    line-height:1.5;
+}
+</style>
+</head>
+<body>
+    <section id="plants" class="plants">
+<h1> Indoor Plants</h1>
+    <div class="card">
+        <img src="https://nurserylive.com/cdn/shop/products/nurserylive-plants-aloe-vera-succulent-plant-16968585871500_700x700.jpg?v=1634213151">
+        <h3>Aloe Vera</h3>
+        <p id="benefits" >Used for skin care, healing wounds, and improving digestion.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://budsnblush.com/cdn/shop/files/Spring_Starter_Pack_Flowers_Instagram_Post_Instagram_Post__o6b6QGiC2y.jpg?v=1730602659">
+        <h3>Money Plant</h3>
+        <p id="benefits" >Improves indoor air quality and adds greenery to homes.</p>
+    </div>
+    <div class="card">
+        <img src="https://plantsguru.com/cdn/shop/files/Sansevieria_Trifasciata_Small_-_Snake_Plant.jpg?v=1746105034&width=1920">
+        <h3>Snake plant</h3>
+        <p id="benefits" >Used for skin care, healing wounds, and improving digestion.</p>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0i30jqjsMK1JEXQRXGnXo83QCO9oBGrK0xw&s">
+        <h3>Areca Plant</h3>
+        <p id="benefits" >Used for skin care, healing wounds, and improving digestion.</p>
+    </div>
+    <div class="card">
+        <img src="data:image/jpeg;base64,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">
+        <h3>Spider Plant</h3>
+        <p id="benefits" >Used for skin care, healing wounds, and improving digestion.</p>
+    </div>
+    <div class="card">
+        <img src="https://www.chhajedgarden.com/cdn/shop/files/assorted-indoor-plants-collection-indoor-plant.jpg?v=1706180472">
+       <br>
+       <br> <br> <p id="benefits" >A medicinal plant with strong immunity-boosting properties.</p>
+    </div><br>
+</body>
+</html>
